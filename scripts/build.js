@@ -681,10 +681,10 @@ input[type=text]{flex:1}
       <h2>☁️ 目的地天气预测<small>出行窗口内降雨分级 · ${wraw.window.start}–${wraw.window.end} 全程预报（含累计降雨量）</small></h2>
       <div class="meta">
         <span class="pill">预测跨度 <b>${wraw.window.start} ~ ${wraw.window.end}</b></span>
-        ${weatherPayload.gradeCounts.dry != null ? `<span class="pill" style="background:#e7f6ee;border-color:#bfe6cf"><b id="wgDry">-</b> 🟢 干爽</span>
+        <span class="pill" style="background:#e7f6ee;border-color:#bfe6cf"><b id="wgDry">-</b> 🟢 干爽</span>
         <span class="pill" style="background:var(--blue-soft);border-color:#b9cdf5"><b id="wgMild">-</b> 🔵 偶有阵雨</span>
         <span class="pill" style="background:var(--amber-soft);border-color:#f3ddb8"><b id="wgWet">-</b> 🟡 多雨</span>
-        <span class="pill" style="background:var(--red-soft);border-color:#f6cdd2"><b id="wgHeavy">-</b> 🔴 强降雨</span>` : ''}
+        <span class="pill" style="background:var(--red-soft);border-color:#f6cdd2"><b id="wgHeavy">-</b> 🔴 强降雨</span>
       </div>
     </div>
     <div class="wmain">
